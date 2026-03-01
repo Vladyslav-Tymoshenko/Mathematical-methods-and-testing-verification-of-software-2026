@@ -1,0 +1,87 @@
+TEXT 1.1 Computer Literacy
+
+The pervasiveness of computers continues to grow at an outstanding rate.
+Computers always change; they become smaller, faster and more powerful. These
+changes have motivated the modern society to become comfortable with basic
+computer-related skills.
+Computer literacy is considered to be a very important skill to possess.
+Employers want their workers to have basic computer skills because their company
+becomes ever more dependent on computers. Many companies try to use computers
+to help run their company faster and cheaper.
+Computers are just common as pen and paper for writing, especially among
+youth. For many applications – especially communicating – computers are preferred
+over pen, paper, and typewriters because of their ability to duplicate and retain
+information and ease of editing.
+As personal computers become common-place and they become more
+powerful, the concept of computer literacy is moving beyond basic functionality to
+move more powerful applications under the heading of multimedia literacy.
+Of course, arguments about computers being commonplace in the first world
+assume that everyone in the first world has equal access to the latest forms of
+technology. However, there is a pronounced digital divide that separates both
+physical access to technology and the ability to use that technology effectively.
+Computer literacy is the knowledge and ability to use computers and
+technology efficiently. Computer literacy can also refer to the comfort level someone
+has with using computer programs and other applications that are associated with
+computers. Another component is knowing how computers work and operate. Being
+literate and functional are generally taken to mean the same thing.
+Where computers are widespread, they are also a part of education. Computers
+are used in schools for many applications such as writing papers or searching the
+Internet for information. Computer skills are also a subject being specifically taught
+in many schools. Students may be taught, for example, how to perform several
+common functions (e.g.: Open a file, Save a file, Quit the program) in very specific
+ways, using one specific version of one specific program. When a graduate of such
+a program encounters a competing program, or even a different version of the same
+
+Англійська професійного спрямування в ІТ ~ 13 ~
+program, they may be confused or even frightened by the differences from what they
+
+learned. The primary factor preventing computer illiterate computer users from self-
+educating may simply be fear of losing data through doing the ―wrong thing‖ or lack
+
+of motivation; in any case, more technically oriented friends and relatives often find
+themselves pressed into service as ―free tech support‖ for such users.
+Aspects of computer literacy include:
+ What is a computer
+ What are its limitations
+ What is a program (not necessarily how to program)
+ What is an algorithm
+ What is computable
+ What a computer cannot do
+ Why computers cannot produce random numbers
+ Some seemingly simple problems are not
+ Concurrency and issues with shared data
+ All computers have the same computing ability with differences in memory
+capacity and speed
+ Understanding the concept of stored data
+ What are the real causes of ―computer errors‖
+ The implications of incorrect (buggy) programs
+ The implications of using a program incorrectly
+ Issues rising from distributed computing
+ Computer security
+ Trojan horse, computer virus, email spoofing, URL spoofing etc.
+ What to do when a security certificate is questioned
+ Password creation (how to avoid bad ones)
+ Social implications/aspects of computing
+ Netiquette or at least E-mail Etiquette
+ Identifying urban legends (and not forwarding them)
+ Critical assessment of internet sources
+ Criminal access to financial databases
+ Keyboarding, mousing (using input devices)
+ Plugging in and turning the computer on
+ Using/understanding user-interface elements (e.g. windows, menus, icons,
+buttons etc.)
+ Composing, editing and printing documents
+ The ability to communicate with others using computers through electronic
+mail (e-mail) or instant messaging services
+ Managing and editing pictures (from cell phones, digital cameras or even
+scans)
+ Opening files and recognizing different file types
+ Multimedia literacy, including, but not limited to:
+
+~ 14 ~ Т. М. Максімішина, О. O. Ленська, Г. Г. Гусєва
+ Making movies
+ Making sound files
+ nteractivity
+ Creating web pages
+A higher order of computer literacy involves a user being able to adapt and
+learn new procedures through various means while using a computer. [20]
